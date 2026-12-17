@@ -5,13 +5,13 @@ from pathlib import Path
 data_path = Path(__file__).parent/"DATA"/"raw.csv"
 data_path.parent.mkdir(parents=True, exist_ok=True)
 
-URL = "https://api.github.com/orgs/python/repos"     # <- CHANGE to your choice from Step 1
-PARAMS = {"per_page": 100}
+URL = "https://disease.sh/v3/covid-19/countries"     # <- CHANGE to your choice from Step 1
+PARAMS = {}
 RECORDS_KEY = None  
 
 RENAME = {}
-KEEP = ["id", "node_id", "name", "full_name", "private", "description"]     # <- your columns
-MUST_HAVE = ["id", "full_name"]
+KEEP = ["country", "continent", "cases", "deaths", "population"]     # <- your columns
+MUST_HAVE = ["cases", "continent"]
 
 def get_data(url, params):
     response = requests.get(url, params=params)

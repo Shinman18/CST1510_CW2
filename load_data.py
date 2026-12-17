@@ -1,6 +1,5 @@
 """
 This script is used to load data from the raw.csv file into the database.
-
 """
 import pandas as pd
 from app_model.db import connect_db

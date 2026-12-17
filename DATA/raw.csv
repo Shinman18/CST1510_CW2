@@ -1,101 +1,232 @@
-id,node_id,name,full_name,private,description
-2474719,MDEwOlJlcG9zaXRvcnkyNDc0NzE5,getpython3.com,python/getpython3.com,False,getpython3.com page and resources.
-3698918,MDEwOlJlcG9zaXRvcnkzNjk4OTE4,community-starter-kit,python/community-starter-kit,False,Collection of resources for Python community organizers
-4241382,MDEwOlJlcG9zaXRvcnk0MjQxMzgy,psf-docs,python/psf-docs,False,PSF Docs
-4299040,MDEwOlJlcG9zaXRvcnk0Mjk5MDQw,historic-python-materials,python/historic-python-materials,False,Contains some old pages from python.org
-4389262,MDEwOlJlcG9zaXRvcnk0Mzg5MjYy,psf-chef,python/psf-chef,False,Chef configuration and cookbooks for the Python Software Foundation
-5630360,MDEwOlJlcG9zaXRvcnk1NjMwMzYw,psfoutreach,python/psfoutreach,False,PSF Outreach website
-6127047,MDEwOlJlcG9zaXRvcnk2MTI3MDQ3,pythondotorg,python/pythondotorg,False,Source code for python.org
-7053637,MDEwOlJlcG9zaXRvcnk3MDUzNjM3,mypy,python/mypy,False,Optional static typing for Python
-7567351,MDEwOlJlcG9zaXRvcnk3NTY3MzUx,raspberryio,python/raspberryio,False,Source code for raspberry.io
-8930173,MDEwOlJlcG9zaXRvcnk4OTMwMTcz,pycon-code-of-conduct,python/pycon-code-of-conduct,False,pycon code of conduct
-13414105,MDEwOlJlcG9zaXRvcnkxMzQxNDEwNQ==,peps,python/peps,False,Python Enhancement Proposals
-15926039,MDEwOlJlcG9zaXRvcnkxNTkyNjAzOQ==,packaging.python.org,python/packaging.python.org,False,Python Packaging User Guide
-23242304,MDEwOlJlcG9zaXRvcnkyMzI0MjMwNA==,psf-salt,python/psf-salt,False,PSF infrastructure configuration
-23553472,MDEwOlJlcG9zaXRvcnkyMzU1MzQ3Mg==,docsbuild-scripts,python/docsbuild-scripts,False,Scripts for building the documentation on docs.python.org
-24216135,MDEwOlJlcG9zaXRvcnkyNDIxNjEzNQ==,planet,python/planet,False,Configuration for Python planets
-24604008,MDEwOlJlcG9zaXRvcnkyNDYwNDAwOA==,typing,python/typing,False,Python static typing home. Hosts the documentation and a user help forum.
-28198936,MDEwOlJlcG9zaXRvcnkyODE5ODkzNg==,speed.python.org,python/speed.python.org,False,
-31696383,MDEwOlJlcG9zaXRvcnkzMTY5NjM4Mw==,typeshed,python/typeshed,False,"Collection of library stubs for Python, with static types"
-33739295,MDEwOlJlcG9zaXRvcnkzMzczOTI5NQ==,asyncio,python/asyncio,False,asyncio historical repository
-40912239,MDEwOlJlcG9zaXRvcnk0MDkxMjIzOQ==,buildbot,python/buildbot,False,Fork of BuildBot formerly running on buildbot.python.org
-43700638,MDEwOlJlcG9zaXRvcnk0MzcwMDYzOA==,psf-packages,python/psf-packages,False,Packages for the PSF infrastructure
-51875828,MDEwOlJlcG9zaXRvcnk1MTg3NTgyOA==,typed_ast,python/typed_ast,False,Modified fork of CPython's ast module that parses `# type:` comments
-54906742,MDEwOlJlcG9zaXRvcnk1NDkwNjc0Mg==,the-knights-who-say-ni,python/the-knights-who-say-ni,False,CLA enforcement bot for Python organization projects
-58329029,MDEwOlJlcG9zaXRvcnk1ODMyOTAyOQ==,devinabox,python/devinabox,False,Documentation and tools to help host a sprint on Python core development
-60299360,MDEwOlJlcG9zaXRvcnk2MDI5OTM2MA==,pythontestdotnet,python/pythontestdotnet,False,source of pythontest.net (resources used for Python test suite)
-61229691,MDEwOlJlcG9zaXRvcnk2MTIyOTY5MQ==,pythonineducation.org,python/pythonineducation.org,False,The pythonineducation.org website
-61442459,MDEwOlJlcG9zaXRvcnk2MTQ0MjQ1OQ==,tlsproxy,python/tlsproxy,False,
-63972479,MDEwOlJlcG9zaXRvcnk2Mzk3MjQ3OQ==,devguide,python/devguide,False,The Python developer's guide
-65913794,MDEwOlJlcG9zaXRvcnk2NTkxMzc5NA==,overload-sig,python/overload-sig,False,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/"
-65949828,MDEwOlJlcG9zaXRvcnk2NTk0OTgyOA==,pyperformance,python/pyperformance,False,Python Performance Benchmark Suite
-67442350,MDEwOlJlcG9zaXRvcnk2NzQ0MjM1MA==,release-tools,python/release-tools,False,Scripts for making (C)Python releases
-76080865,MDEwOlJlcG9zaXRvcnk3NjA4MDg2NQ==,core-workflow,python/core-workflow,False,Issue tracker for CPython's workflow
-80488055,MDEwOlJlcG9zaXRvcnk4MDQ4ODA1NQ==,buildmaster-config,python/buildmaster-config,False,Configuration for buildbot.python.org
-81598961,MDEwOlJlcG9zaXRvcnk4MTU5ODk2MQ==,cpython,python/cpython,False,The Python programming language
-83239542,MDEwOlJlcG9zaXRvcnk4MzIzOTU0Mg==,docker-bpo,python/docker-bpo,False,Docker image for bugs.python.org
-87574304,MDEwOlJlcG9zaXRvcnk4NzU3NDMwNA==,bedevere,python/bedevere,False,A bot to help identify missing information for CPython pull requests
-92079817,MDEwOlJlcG9zaXRvcnk5MjA3OTgxNw==,cpython-source-deps,python/cpython-source-deps,False,Source for packages that the cpython build process depends on
-92080048,MDEwOlJlcG9zaXRvcnk5MjA4MDA0OA==,cpython-bin-deps,python/cpython-bin-deps,False,Binaries that the cpython build process depends on
-92097535,MDEwOlJlcG9zaXRvcnk5MjA5NzUzNQ==,python-docs-fr,python/python-docs-fr,False,Mirroir de https://git.afpy.org/AFPy/python-docs-fr
-93341818,MDEwOlJlcG9zaXRvcnk5MzM0MTgxOA==,python-docs-theme,python/python-docs-theme,False,Sphinx theme for Python documentation
-94006355,MDEwOlJlcG9zaXRvcnk5NDAwNjM1NQ==,python-docs-hu,python/python-docs-hu,False,Hungarian Translation of the Python Documentation
-94006436,MDEwOlJlcG9zaXRvcnk5NDAwNjQzNg==,python-docs-ja,python/python-docs-ja,False,Japanese Translation of the Python Documentation
-94006508,MDEwOlJlcG9zaXRvcnk5NDAwNjUwOA==,python-docs-bn-in,python/python-docs-bn-in,False,Bengali Translation of the Python Documentation
-95158375,MDEwOlJlcG9zaXRvcnk5NTE1ODM3NQ==,python-docs-pt-br,python/python-docs-pt-br,False,Brazilian Portuguese translation of the Python Documentation
-95175803,MDEwOlJlcG9zaXRvcnk5NTE3NTgwMw==,psf-infra-meta,python/psf-infra-meta,False,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :)
-99449805,MDEwOlJlcG9zaXRvcnk5OTQ0OTgwNQ==,consul-operator,python/consul-operator,False,A kubernetes operator for consul
-100368452,MDEwOlJlcG9zaXRvcnkxMDAzNjg0NTI=,redistributor-guide,python/redistributor-guide,False,Guidance & recommendations for anyone publishing their own binary builds of CPython
-100623862,MDEwOlJlcG9zaXRvcnkxMDA2MjM4NjI=,psf-community-resources,python/psf-community-resources,False,Short guides to PSF-related resources
-102508556,MDEwOlJlcG9zaXRvcnkxMDI1MDg1NTY=,miss-islington,python/miss-islington,False,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests
-114343554,MDEwOlJlcG9zaXRvcnkxMTQzNDM1NTQ=,bpo-builder,python/bpo-builder,False,bugs.python.org builder image & other deployment artifacts
-117242222,MDEwOlJlcG9zaXRvcnkxMTcyNDIyMjI=,python-docs-ko,python/python-docs-ko,False,Korean translation of the Python documentation
-127166423,MDEwOlJlcG9zaXRvcnkxMjcxNjY0MjM=,python-dev-survey,python/python-dev-survey,False,Place for gathering feedback from the public on the Python Developers Survey
-137490374,MDEwOlJlcG9zaXRvcnkxMzc0OTAzNzQ=,bugs.python.org,python/bugs.python.org,False,Meta-issue tracker for bugs.python.org
-138458545,MDEwOlJlcG9zaXRvcnkxMzg0NTg1NDU=,python-docs-zh-tw,python/python-docs-zh-tw,False,Traditional Chinese (zh-tw) translation of the Python Documentation
-148399527,MDEwOlJlcG9zaXRvcnkxNDgzOTk1Mjc=,blurb_it,python/blurb_it,False,`blurb add` over the internet
-154145163,MDEwOlJlcG9zaXRvcnkxNTQxNDUxNjM=,python-docs-zh-cn,python/python-docs-zh-cn,False,Simplified Chinese translation of the Python documentation
-165752308,MDEwOlJlcG9zaXRvcnkxNjU3NTIzMDg=,mypy_extensions,python/mypy_extensions,False,Extensions for mypy
-170376737,MDEwOlJlcG9zaXRvcnkxNzAzNzY3Mzc=,steering-council,python/steering-council,False,Communications from the Steering Council
-172050043,MDEwOlJlcG9zaXRvcnkxNzIwNTAwNDM=,codespeed,python/codespeed,False,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org
-182553592,MDEwOlJlcG9zaXRvcnkxODI1NTM1OTI=,python-docs-it,python/python-docs-it,False,Italian translation of the Python documentation.
-185224402,MDEwOlJlcG9zaXRvcnkxODUyMjQ0MDI=,python-docs-es,python/python-docs-es,False,Spanish translation of the Python documentation.
-189480743,MDEwOlJlcG9zaXRvcnkxODk0ODA3NDM=,cherry-picker,python/cherry-picker,False,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.
-189506228,MDEwOlJlcG9zaXRvcnkxODk1MDYyMjg=,.github,python/.github,False,Organization-wide GitHub settings
-214049428,MDEwOlJlcG9zaXRvcnkyMTQwNDk0Mjg=,python-docs-id,python/python-docs-id,False,Terjemahan Bahasa Indonesia untuk Dokumentasi Python
-227235970,MDEwOlJlcG9zaXRvcnkyMjcyMzU5NzA=,python-docs-pl,python/python-docs-pl,False,Polskie tłumaczenie dokumentacji Pythona
-228462148,MDEwOlJlcG9zaXRvcnkyMjg0NjIxNDg=,exceptiongroups,python/exceptiongroups,False,An early draft of a PEP around Exception Groups in Python
-237821775,MDEwOlJlcG9zaXRvcnkyMzc4MjE3NzU=,hugs.python.org,python/hugs.python.org,False,
-242158882,MDEwOlJlcG9zaXRvcnkyNDIxNTg4ODI=,tzdata,python/tzdata,False,Python package wrapping the IANA time zone database
-269418584,MDEwOlJlcG9zaXRvcnkyNjk0MTg1ODQ=,pythoncapi-compat,python/pythoncapi-compat,False,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.
-285913947,MDEwOlJlcG9zaXRvcnkyODU5MTM5NDc=,core-sprint,python/core-sprint,False,Repo for Virtual Core Dev Sprint 2020
-306147182,MDEwOlJlcG9zaXRvcnkzMDYxNDcxODI=,importlib_resources,python/importlib_resources,False,Backport of the importlib.resources module
-306448340,MDEwOlJlcG9zaXRvcnkzMDY0NDgzNDA=,importlib_metadata,python/importlib_metadata,False,Library to access metadata for Python packages
-309193997,MDEwOlJlcG9zaXRvcnkzMDkxOTM5OTc=,pootle-python-org-backup,python/pootle-python-org-backup,False,
-329680286,MDEwOlJlcG9zaXRvcnkzMjk2ODAyODY=,language-summit,python/language-summit,False,Resources for the annual Python Language Summit
-358684955,MDEwOlJlcG9zaXRvcnkzNTg2ODQ5NTU=,docs-community,python/docs-community,False,Community management for documentation contributors and the Docs Workgroup
-389008456,MDEwOlJlcG9zaXRvcnkzODkwMDg0NTY=,discord-bot,python/discord-bot,False,Discord Bot for Core Devs Discord server
-439623558,R_kgDOGjQfhg,python-docs-tr,python/python-docs-tr,False,Turkish Translation of the Python Documentation
-494077289,R_kgDOHXMFaQ,typing_extensions,python/typing_extensions,False,Backported and experimental type hints for Python
-504323168,R_kgDOHg9cYA,python-docs-uk,python/python-docs-uk,False,Ukrainian translation of the Python Documentation
-656847333,R_kgDOJyax5Q,bench_runner,python/bench_runner,False,Code for running pyperformance benchmarks on Github Action runners
-724378571,R_kgDOKy0jyw,typing-council,python/typing-council,False,Decisions by the Python Typing Council
-735568182,R_kgDOK9fhNg,python-docs-ru,python/python-docs-ru,False,Russian Translation of the Python Docs
-740726840,R_kgDOLCaYOA,editorial-board,python/editorial-board,False,Communications of the Python Documentation Editorial Board
-772031619,R_kgDOLgREgw,python-docs-el,python/python-docs-el,False,Greek Translation of the Python Documentation
-775007678,R_kgDOLjGtvg,blurb,python/blurb,False,Command-line tool to manage CPython Misc/NEWS.d entries
-819981950,R_kgDOMN_ufg,webhook-mailer,python/webhook-mailer,False,GitHub Webhooks -> Email
-821105577,R_kgDOMPETqQ,psrt-ghsa-bot,python/psrt-ghsa-bot,False,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories
-861901369,R_kgDOM1-SOQ,cpython-devcontainers,python/cpython-devcontainers,False,Repository for devcontainers of CPython
-930032802,R_kgDON28sog,python-docs-fa,python/python-docs-fa,False,Farsi (Persian) translation of the official Python documentation
-942644792,R_kgDOOC-eOA,python-docs-ro,python/python-docs-ro,False,O traducere în românește a documentației Python.
-974364212,R_kgDOOhOeNA,pymanager,python/pymanager,False,The Python Install Manager (for Windows)
-1006259285,R_kgDOO_pMVQ,memory.python.org,python/memory.python.org,False,A memory benchmarking and analysis tool for CPython development
-1037538655,R_kgDOPdeVXw,python-docs-sv,python/python-docs-sv,False,Sweedish Translation of the Python Documentation
-1075604713,R_kgDOQBxs6Q,prebuilt-cpython,python/prebuilt-cpython,False,Repository for discussing/planning prebuilt binaries of CPython
-1098149642,R_kgDOQXRvCg,library-fuzzers,python/library-fuzzers,False,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib"
-1156848641,R_kgDORPQcAQ,python-insider-blog,python/python-insider-blog,False,
-1266055386,R_kgDOS3Z42g,python-docs-pa,python/python-docs-pa,False,Punjabi (India) translation of the Python Documentation.
-1361702516,R_kgDOUSnudA,python-docs-de,python/python-docs-de,False,German translation of the Python Documentation
-1367449019,R_kgDOUYGduw,turtle-translations,python/turtle-translations,False,Translations of the docstrings of Python's 'turtle' module.
-1376359880,R_kgDOUgmVyA,packaging-council,python/packaging-council,False,Public Records from the Python Packaging Council
+country,continent,cases,deaths,population
+Afghanistan,Asia,234174,7996,40754388
+Albania,Europe,334863,3605,2866374
+Algeria,Africa,272010,6881,45350148
+Andorra,Europe,48015,165,77463
+Angola,Africa,107327,1937,35027343
+Anguilla,North America,3904,12,15230
+Antigua and Barbuda,North America,9106,146,99509
+Argentina,South America,10128845,130841,46010234
+Armenia,Asia,451831,8777,2971966
+Aruba,North America,44224,292,107609
+Australia,Australia-Oceania,11853144,24414,26068792
+Austria,Europe,6081287,22542,9066710
+Azerbaijan,Asia,835234,10400,10300205
+Bahamas,North America,38084,844,400516
+Bahrain,Asia,729549,1574,1783983
+Bangladesh,Asia,2049377,29493,167885689
+Barbados,North America,110578,648,288023
+Belarus,Europe,994037,7118,9432800
+Belgium,Europe,4861695,34376,11668278
+Belize,North America,71409,688,412190
+Benin,Africa,28036,163,12784726
+Bermuda,North America,18860,165,61939
+Bhutan,Asia,62697,21,787941
+Bolivia,South America,1212131,22407,11992656
+Bosnia,Europe,403615,16388,3249317
+Botswana,Africa,330638,2801,2441162
+Brazil,South America,38743918,711380,215353593
+British Virgin Islands,North America,7392,64,30596
+Brunei,Asia,343719,225,445431
+Bulgaria,Europe,1339851,38748,6844597
+Burkina Faso,Africa,22114,400,22102838
+Burundi,Africa,54721,38,12624840
+Cabo Verde,Africa,64477,417,567678
+Cambodia,Asia,139103,3056,17168639
+Cameroon,Africa,125379,1974,27911548
+Canada,North America,4946090,59034,38388419
+Caribbean Netherlands,North America,11682,38,26647
+Cayman Islands,North America,31472,37,67277
+Central African Republic,Africa,15440,113,5016678
+Chad,Africa,7701,194,17413580
+Channel Islands,Europe,101717,228,176463
+Chile,South America,5384853,64497,19250195
+China,Asia,503302,5272,1448471400
+Colombia,South America,6400173,143200,51512762
+Comoros,Africa,9109,161,907419
+Congo,Africa,25375,386,5797805
+Cook Islands,Australia-Oceania,7203,2,17571
+Costa Rica,North America,1238883,9428,5182354
+Croatia,Europe,1309728,18687,4059286
+Cuba,North America,1115251,8530,11305652
+Curaçao,North America,45986,295,165529
+Cyprus,Asia,681110,1365,1223387
+Czechia,Europe,4759041,43517,10736784
+Côte d'Ivoire,Africa,88384,835,27742298
+DRC,Africa,99338,1468,95240792
+Denmark,Europe,3183756,8814,5834950
+Diamond Princess,,712,13,0
+Djibouti,Africa,15690,189,1016097
+Dominica,North America,16038,74,72344
+Dominican Republic,North America,675890,4384,11056370
+Ecuador,South America,1070188,36043,18113361
+Egypt,Africa,516023,24613,106156692
+El Salvador,North America,201855,4230,6550389
+Equatorial Guinea,Africa,17229,183,1496662
+Eritrea,Africa,10189,103,3662244
+Estonia,Europe,628070,3001,1321910
+Ethiopia,Africa,501157,7574,120812698
+Falkland Islands (Malvinas),South America,1930,0,3539
+Faroe Islands,Europe,34658,28,49233
+Fiji,Australia-Oceania,69117,885,909466
+Finland,Europe,1516117,11958,5554960
+France,Europe,40138560,167642,65584518
+French Guiana,South America,98041,420,314169
+French Polynesia,Australia-Oceania,79254,650,284164
+Gabon,Africa,49051,307,2331533
+Gambia,Africa,12626,372,2558482
+Georgia,Asia,1861665,17132,3968738
+Germany,Europe,38828995,183027,83883596
+Ghana,Africa,171889,1462,32395450
+Gibraltar,Europe,20550,113,33704
+Greece,Europe,6101379,37869,10316637
+Greenland,North America,11971,21,56973
+Grenada,North America,19693,238,113475
+Guadeloupe,North America,203235,1021,399794
+Guatemala,North America,1291293,20289,18584039
+Guinea,Africa,38572,468,13865691
+Guinea-Bissau,Africa,9614,177,2063367
+Guyana,South America,74137,1300,794045
+Haiti,North America,34667,860,11680283
+Holy See (Vatican City State),Europe,29,0,799
+Honduras,North America,474590,11165,10221247
+Hong Kong,Asia,2937609,14924,7604299
+Hungary,Europe,2230232,49048,9606259
+Iceland,Europe,209906,229,345393
+India,Asia,45035393,533570,1406631776
+Indonesia,Asia,6829221,162063,279134505
+Iran,Asia,7627186,146811,86022837
+Iraq,Asia,2465545,25375,42164965
+Ireland,Europe,1734582,9491,5020199
+Isle of Man,Europe,38008,116,85732
+Israel,Asia,4841772,12707,9326000
+Italy,Europe,26723249,196487,60262770
+Jamaica,North America,156869,3756,2985094
+Japan,Asia,33803572,74694,125584838
+Jordan,Asia,1746997,14122,10300869
+Kazakhstan,Asia,1411831,13848,19205043
+Kenya,Africa,344130,5689,56215221
+Kiribati,Australia-Oceania,5085,24,123419
+Kuwait,Asia,667158,2570,4380326
+Kyrgyzstan,Asia,206897,2991,6728271
+Lao People's Democratic Republic,Asia,218970,758,7481023
+Latvia,Europe,982505,6715,1848837
+Lebanon,Asia,1243838,10952,6684849
+Lesotho,Africa,36138,723,2175699
+Liberia,Africa,8090,295,5305117
+Libyan Arab Jamahiriya,Africa,507274,6437,7040745
+Liechtenstein,Europe,21574,94,38387
+Lithuania,Europe,1397806,9897,2661708
+Luxembourg,Europe,391232,1232,642371
+MS Zaandam,,9,2,0
+Macao,Asia,27673,123,667490
+Macedonia,Europe,350567,9976,2081304
+Madagascar,Africa,68486,1426,29178077
+Malawi,Africa,89535,2686,20180839
+Malaysia,Asia,5278406,37348,33181072
+Maldives,Asia,186694,316,540985
+Mali,Africa,33164,743,21473764
+Malta,Europe,121420,885,444033
+Marshall Islands,Australia-Oceania,16138,17,60057
+Martinique,North America,230354,1102,374087
+Mauritania,Africa,63848,997,4901981
+Mauritius,Africa,43025,1051,1274727
+Mayotte,Africa,42027,188,286259
+Mexico,North America,7702809,334958,131562772
+Micronesia,Australia-Oceania,26547,65,117489
+Moldova,Europe,635145,12218,4013171
+Monaco,Europe,17181,67,39783
+Mongolia,Asia,1011496,2284,3378078
+Montenegro,Europe,296542,2846,627950
+Montserrat,North America,1403,8,4965
+Morocco,Africa,1278992,16303,37772756
+Mozambique,Africa,233731,2250,33089461
+Myanmar,Asia,641873,19495,55227143
+N. Korea,Asia,4772813,74,25990679
+Namibia,Africa,172389,4106,2633874
+Nauru,Australia-Oceania,5393,1,10903
+Nepal,Asia,1003450,12031,30225582
+Netherlands,Europe,8635786,22992,17211447
+New Caledonia,Australia-Oceania,80064,314,290915
+New Zealand,Australia-Oceania,2621111,5697,4898203
+Nicaragua,North America,18491,225,6779100
+Niger,Africa,9931,312,26083660
+Nigeria,Africa,267188,3155,216746934
+Niue,Australia-Oceania,1059,0,1622
+Norway,Europe,1509732,6638,5511370
+Oman,Asia,399449,4628,5323993
+Pakistan,Asia,1581936,30664,229488994
+Palau,Australia-Oceania,6290,10,18233
+Palestine,Asia,621008,5404,5345541
+Panama,North America,1059893,8727,4446964
+Papua New Guinea,Australia-Oceania,46864,670,9292169
+Paraguay,South America,837602,20155,7305843
+Peru,South America,4572667,222161,33684208
+Philippines,Asia,4140383,66864,112508994
+Poland,Europe,6661991,120598,37739785
+Portugal,Europe,5643062,28126,10140570
+Qatar,Asia,514524,690,2979915
+Romania,Europe,3529735,68929,19031335
+Russia,Europe,24124215,402756,145805947
+Rwanda,Africa,133518,1468,13600464
+Réunion,Africa,494595,921,908061
+S. Korea,Asia,34571873,35934,51329899
+Saint Helena,Africa,2166,0,6115
+Saint Kitts and Nevis,North America,6607,48,53871
+Saint Lucia,North America,30215,410,185113
+Saint Martin,North America,12324,63,39730
+Saint Pierre Miquelon,North America,3452,2,5759
+Saint Vincent and the Grenadines,North America,9674,124,111551
+Samoa,Australia-Oceania,17006,31,202239
+San Marino,Europe,26185,128,34085
+Sao Tome and Principe,Africa,6778,80,227679
+Saudi Arabia,Asia,841469,9646,35844909
+Senegal,Africa,89053,1971,17653671
+Serbia,Europe,2615054,18057,8653016
+Seychelles,Africa,51220,172,99426
+Sierra Leone,Africa,7779,126,8306436
+Singapore,Asia,3006155,2024,5943546
+Sint Maarten,North America,11051,92,43966
+Slovakia,Europe,1877605,21224,5460193
+Slovenia,Europe,1356546,7100,2078034
+Solomon Islands,Australia-Oceania,25954,199,721159
+Somalia,Africa,27334,1361,16841795
+South Africa,Africa,4076463,102595,60756135
+South Sudan,Africa,18819,147,11618511
+Spain,Europe,13914811,121760,46719142
+Sri Lanka,Asia,672754,16897,21575842
+St. Barth,North America,5507,6,9945
+Sudan,Africa,63993,5046,45992020
+Suriname,South America,82588,1408,596831
+Swaziland,Africa,75191,1427,1184817
+Sweden,Europe,2754129,27407,10218971
+Switzerland,Europe,4453053,14452,8773637
+Syrian Arab Republic,Asia,57743,3165,19364809
+Taiwan,Asia,10241523,19005,23888595
+Tajikistan,Asia,17786,125,9957464
+Tanzania,Africa,43223,846,63298550
+Thailand,Asia,4770149,34586,70078203
+Timor-Leste,Asia,23460,138,1369429
+Togo,Africa,39572,290,8680837
+Tokelau,Australia-Oceania,80,0,1378
+Tonga,Australia-Oceania,16950,13,107749
+Trinidad and Tobago,North America,191496,4390,1406585
+Tunisia,Africa,1153361,29423,12046656
+Turkey,Asia,17232066,102174,85561976
+Turks and Caicos Islands,North America,6752,40,39741
+Tuvalu,Australia-Oceania,2943,1,12066
+UAE,Asia,1067030,2349,10081785
+UK,Europe,24910387,232112,68497907
+USA,North America,111820082,1219487,334805269
+Uganda,Africa,172149,3632,48432863
+Ukraine,Europe,5557995,112418,43192122
+Uruguay,South America,1041111,7664,3496016
+Uzbekistan,Asia,253662,1637,34382084
+Vanuatu,Australia-Oceania,12019,14,321832
+Venezuela,South America,552695,5856,29266991
+Vietnam,Asia,11625195,43206,98953541
+Wallis and Futuna,Australia-Oceania,3550,8,10982
+Western Sahara,Africa,10,1,626161
+Yemen,Asia,11945,2159,31154867
+Zambia,Africa,349304,4069,19470234
+Zimbabwe,Africa,266359,5740,15331428
