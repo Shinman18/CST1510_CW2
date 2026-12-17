@@ -16,9 +16,11 @@ def is_valid_hash(password: str, hashed_password: str) -> bool:
     binary_hashed = hashed_password.encode('utf-8')
     return bcrypt.checkpw(binary_password, binary_hashed)
 
-def add_user(conn, user_name, password_hash):
+def add_user(conn, user_name, password):
     curr = conn.cursor()
-    curr.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)", (user_name, generate_hash(password_hash)))
+    curr.execute(
+        "INSERT INTO users (username, password_hash) VALUES (?, ?)",
+        (user_name, generate_hash(password)))
     conn.commit()
 
 def register_user(conn, username, password):
