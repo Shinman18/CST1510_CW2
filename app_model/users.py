@@ -27,9 +27,11 @@ def register_user(conn, username, password):
     if username == "" or ":" in username:
         return False, "Invalid username, cannot be empty or contain a colon."
     if len(password) < 8:
-        return False, "Password must be at least 8 characters long." 
-
-    add_user(conn, username, password) # add user to the database
+        return False, "Password must be at least 8 characters long."
+    try:
+        add_user(conn, username, password)
+    except sqlite3.IntegrityError:
+        return False, "Username already exists."
     return True, "User registered successfully."
 
 def get_user(conn, username):
@@ -39,9 +41,11 @@ def get_user(conn, username):
     return cursor.fetchone()
 
 def login_user(conn, username, password):
-    """check a username and password. returns (True or false, message)."""
-    _, username, stored_hashed_password = get_user(conn, username)
-    if username.lower() == username.strip().lower():
-        if is_valid_hash(password, stored_hashed_password):
-            return True, "Login successful."
+    """Check a username and password."""
+    user = get_user(conn, username.strip())
+    if user is None:
+        return False, "Invalid username or password."
+    stored_hashed_password = user[2]
+    if is_valid_hash(password, stored_hashed_password):
+        return True, "Login successful."
     return False, "Invalid username or password."
