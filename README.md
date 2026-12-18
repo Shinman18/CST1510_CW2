@@ -181,4 +181,4 @@ Built for **CST1510**, Middlesex University.
 
 - **Data:** [disease.sh COVID-19 API](https://disease.sh/)
 - **Libraries:** [Streamlit](https://docs.streamlit.io/), [pandas](https://pandas.pydata.org/), [requests](https://docs.python-requests.org/en/latest/), [bcrypt](https://pypi.org/project/bcrypt/), [Altair](https://altair-viz.github.io/) and [pytest](https://docs.pytest.org/).
-- **Generative AI:** ChatGPT and Copilot were used to assist with understanding code, debugging errors and developing tests. All code wasteste d as part of the project development.
+- **Generative AI:** ChatGPT and Copilot were used to assist with understanding code, debugging errors and developing tests. All code was tested as part of the project development.
