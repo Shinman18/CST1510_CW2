@@ -12,6 +12,15 @@ def load_data(conn):
     print(f"Loaded {len(df)} records into the database.")
 
 
+def initialize_records(conn):
+    """Create and seed the records table if it does not exist."""
+    table_exists = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'records'"
+    ).fetchone()
+    if table_exists is None:
+        load_data(conn)
+
+
 def get_all_records(conn):
     """Retrieve all records from the database."""
     df = pd.read_sql("SELECT * FROM records", conn)

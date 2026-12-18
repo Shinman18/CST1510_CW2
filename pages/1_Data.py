@@ -2,9 +2,10 @@ import altair as alt
 import streamlit as st
 
 from app_model.db import connect_db
-from app_model.records import get_all_records
+from app_model.records import get_all_records, initialize_records
 
 conn = connect_db()
+initialize_records(conn)
 
 st.title("Data Dashboard")
 
@@ -31,6 +32,9 @@ column1, column2, column3 = st.columns(3)
 column1.metric("Total Records", len(filtered_df))
 column2.metric("Total Cases", int(filtered_df["cases"].sum()))
 column3.metric("Total Deaths", int(filtered_df["deaths"].sum()))
+
+st.subheader("View Data Table")
+st.dataframe(filtered_df, width="stretch")
 
 left, right = st.columns(2)
 with left:
@@ -66,6 +70,3 @@ with right:
         .properties(height=320)
     )
     st.altair_chart(deaths_chart, width="stretch", on_select="ignore")
-
-with st.expander("View Data Table"):
-    st.dataframe(filtered_df)

@@ -1,11 +1,15 @@
 
 import streamlit as st
 from app_model.db import connect_db
+from app_model.records import initialize_records
+from app_model.schema import create_table
 from app_model.users import register_user, login_user
 
 st.set_page_config(page_title="User Registration and Login", page_icon=":key:")
 
 conn = connect_db()
+create_table(conn)
+initialize_records(conn)
 
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = False

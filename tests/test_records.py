@@ -5,6 +5,7 @@ import sqlite3
 from app_model.records import (
     load_data,
     get_all_records,
+    initialize_records,
     add_record,
     update_record,
     delete_record
@@ -36,6 +37,16 @@ def test_records_columns(conn):
     assert list(df.columns) == [
         "country", "continent", "cases", "deaths", "population"
     ]
+
+
+def test_initialize_records_creates_missing_table_and_preserves_existing_data(conn):
+    initialize_records(conn)
+    add_record(conn, "Test Country", "Europe", 1000, 50, 50000)
+
+    initialize_records(conn)
+
+    df = get_all_records(conn)
+    assert "Test Country" in df["country"].values
 
 
 def test_add_record(conn):
